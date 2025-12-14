@@ -1,0 +1,14 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Secrets
+.env
+backend/.env
+backend/run_local.sh
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
